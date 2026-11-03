@@ -5,7 +5,7 @@ Apaixonado por tecnologia desde a infância, transformei a curiosidade em carrei
 
 * 🎓 Estudante de Análise e Desenvolvimento de Sistemas (Estácio).
 * 🌍 Inglês Intermediário voltado para TI (Certificado pela UECE).
-* 📍 Baseado em Fortaleza/CE.
+* 📍 Fortaleza/CE.
 
 ### 🛠️ Tecnologias e Ferramentas
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
