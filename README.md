@@ -1,7 +1,7 @@
 # Olá, eu sou o Wesley! 👋
 
 ### 👨‍💻 Sobre mim
-Apaixonado por tecnologia desde a infância, transformei a curiosidade em carreira profissional. Atualmente, foco minha atuação no desenvolvimento com **Python** e na manipulação de dados com **SQL**, unindo lógica de programação à eficiência operacional.
+Desenvolvedor em formação focado em construir APIs, automações e na manipulação e organização de dados com Python e SQL, unindo lógica de programação, qualidade de software  e eficiência operacional. Atualmente venho desenvolvendo projetos práticos integrando bancos de dados relacionais, conteinerização com Docker e agentes de Inteligência Artificial.
 
 * 🎓 Estudante de Análise e Desenvolvimento de Sistemas (Estácio).
 * 🌍 Inglês Intermediário voltado para TI (Certificado pela UECE).
