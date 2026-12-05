@@ -7,7 +7,7 @@ Apaixonado por tecnologia desde a infância, transformei a curiosidade em carrei
 * 🌍 Inglês Intermediário voltado para TI (Certificado pela UECE).
 * 📍 Fortaleza/CE.
 
-### 🛠️ Linguagens | Frameworks | Ferramenteas
+### 🛠️ Linguagens | Frameworks | Ferramentas
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQL](https://img.shields.io/badge/sql-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
