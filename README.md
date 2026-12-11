@@ -1,9 +1,17 @@
 # Olá, eu sou o Wesley! 👋
 
 ### 👨‍💻 Sobre mim
-Desenvolvedor em formação focado em construir APIs, automações e na manipulação e organização de dados com Python e SQL, unindo lógica de programação, qualidade de software  e eficiência operacional. Atualmente venho desenvolvendo projetos práticos integrando bancos de dados relacionais, conteinerização com Docker e agentes de Inteligência Artificial.
+🚀 Estudante de Análise e Desenvolvimento de Sistemas, focado no desenvolvimento de aplicações web, APIs e automação.
+🛠️ Experiência prática construindo projetos completos: telas no front-end, regras de negócio no back-end e gravação e consulta de dados em bancos SQL.
+🧪 Preocupação com qualidade de código, escrevendo testes automatizados com Pytest e rodando aplicações em Docker.
+📊 Vivência prévia com rotinas financeiras e contabil, trazendo organização e atenção aos detalhes para o desenvolvimento.
+🔥 Áreas de Atuação
+Desenvolvimento Web & Front-end: Criação de interfaces responsivas e interativas com HTML5, CSS3 e JavaScript.
+Back-end & APIs: Criação e consumo de APIs REST com Python, FastAPI e Programação Orientada a Objetos (POO).
+Banco de Dados: Criação de tabelas, consultas SQL, validação e organização de dados com PostgreSQL e SQLite.
+Testes & Ferramentas: Testes automatizados com pytest, versionamento com Git/GitHub e containers com Docker no Linux.
 
-* 🎓 Estudante de Análise e Desenvolvimento de Sistemas (Estácio).
+* 🎓 Estudante de Análise e Desenvolvimento de Sistemas.
 * 🌍 Inglês Intermediário voltado para TI (Certificado pela UECE).
 * 📍 Fortaleza/CE.
 
