@@ -48,11 +48,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wesley-santana-dev/)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wesleysantana001@gmail.com)
 
-
-* 🎓 Estudante de Análise e Desenvolvimento de Sistemas.
-* 🌍 Inglês Intermediário voltado para TI (Certificado pela UECE).
-* 📍 Fortaleza/CE.
-
 ### 🛠️ Linguagens | Frameworks | Ferramentas
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
