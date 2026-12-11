@@ -1,11 +1,11 @@
 # Olá, eu sou o Wesley! 👋
 
 ### 👨‍💻 Sobre mim
-🚀 Estudante de Análise e Desenvolvimento de Sistemas, focado no desenvolvimento de aplicações web, APIs e automação.
-🛠️ Experiência prática construindo projetos completos: telas no front-end, regras de negócio no back-end e gravação e consulta de dados em bancos SQL.
-🧪 Preocupação com qualidade de código, escrevendo testes automatizados com Pytest e rodando aplicações em Docker.
-📊 Vivência prévia com rotinas financeiras e contabil, trazendo organização e atenção aos detalhes para o desenvolvimento.
-🔥 Áreas de Atuação
+*🚀 Estudante de Análise e Desenvolvimento de Sistemas, focado no desenvolvimento de aplicações web, APIs e automação.
+*🛠️ Experiência prática construindo projetos completos: telas no front-end, regras de negócio no back-end e gravação e consulta de dados em bancos SQL.
+*🧪 Preocupação com qualidade de código, escrevendo testes automatizados com Pytest e rodando aplicações em Docker.
+*📊 Vivência prévia com rotinas financeiras e contabil, trazendo organização e atenção aos detalhes para o desenvolvimento.
+*🔥 Áreas de Atuação
 Desenvolvimento Web & Front-end: Criação de interfaces responsivas e interativas com HTML5, CSS3 e JavaScript.
 Back-end & APIs: Criação e consumo de APIs REST com Python, FastAPI e Programação Orientada a Objetos (POO).
 Banco de Dados: Criação de tabelas, consultas SQL, validação e organização de dados com PostgreSQL e SQLite.
